@@ -10,4 +10,4 @@ I'm currently studying **Python AI Developer** at **Nackademin** in Stockholm, S
 - I am a motivated person who likes taking on new challenges, learning new technologies, and collaborating with others on new projects where I can apply my skills, contribute to the team, and continue developing professionaly.
 
 ## Current focus 
-- I am currently expanding my knowledge in AI development, focusing on building practical AI applications using Python, LLMs, APIs, and modern AI frameworks, with a particular interest in RAG systems, AI chatbots, and AI agents that automate tasks and solve real-world problems.
+- I am currently expanding my knowledge in **AI development**, focusing on building practical AI applications using Python, LLMs, APIs, and modern AI frameworks, with a particular interest in RAG systems, AI chatbots, and AI agents that automate tasks and solve real-world problems.
