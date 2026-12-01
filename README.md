@@ -1,6 +1,6 @@
 # 👋 Hi, there!
 
-My name is **Andres Trujillo**, and welcome to my GitHub portfolio! 
+My name is **Andres Trujillo**, and welcome to my GitHub profile! 
 
 I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. I have a background as Data Engineer where I worked in many different projects in Python, SQL, ETL/ELT, data warehouse & AI Engineering.
 
