@@ -13,18 +13,16 @@ I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. 
 
 **Stockholm House Prices Prediction:** https://github.com/AndresTrujillo1811-bit/stockholm_house_prices_prediction
  - A exam project in Data Engineering where I built a data pipeline for machine learning using Hemnet's data to predict house prices in Stockholm.
-
-   **Technologies:** Python, Pandas, ETL, scikit-learn, Joblib, Streamlit, Matplotlib, Seaborn, Numpy, uv
-
-
-
-
-
+ - **Technologies:** Python, Pandas, ETL, scikit-learn, Joblib, Streamlit, Matplotlib, Seaborn, Numpy, uv
 
 **RAG the Youtuber:** https://github.com/AndresTrujillo1811-bit/rag_youtuber_project
 - A RAG chatbot that answers questions about Data Engineering based on provided transcripts in Markdown-format.
+- **Technologies**: Python, Gemini-API, PydanticAI, LanceDB, FastAPI, Streamlit, Azure, requests, uv
 
-  **Technologies**: Python, uv, Gemini-API, PydanticAI, LanceDB, FastAPI, Streamlit, Azure, requests
+**HR Analytics Dashboard**: https://github.com/AndresTrujillo1811-bit/big_data_and_cloud_project_de24
+- Group project where we build a data pipeline to fetch, transform, and visualize job advertisements from the JobTech API, using a modern data stack. It demonstrates also a deployment of the pipeline and dashboard to Azure,
+and orchestration.
+- **Technologies**: Python, SQL, ELT, DLT, DuckDB, DBT, Dagster, Streamlit, Docker, Azure, uv
 
 ## Current Focus 
 - I am currently expanding my knowledge in **AI development**, focusing on building practical AI applications using Python, LLMs, APIs, and modern AI frameworks, with a particular interest in RAG systems, AI chatbots, and AI agents that automate tasks and solve real-world problems.
