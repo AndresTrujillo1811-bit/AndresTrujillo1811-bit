@@ -9,5 +9,11 @@ I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. 
   
 - I am a motivated person who likes taking on new challenges, learning new technologies, and collaborating with others on new projects where I can apply my skills, contribute to the team, and continue developing professionaly.
 
-## Current focus 
+## Featured Projects ⌨️
+
+**Stockholm House Prices Prediction:** https://github.com/AndresTrujillo1811-bit/stockholm_house_prices_prediction
+- A exam project in Data Engineering where I built a data pipeline for machine learning using Hemnet's data to predict housing prices in Stockholm.
+  **Technologies:** Python, Pandas, ETL, scikit-learn, Joblib, Streamlit, Matplotlib, Seaborn, Numpy, uv 
+
+## Current Focus 
 - I am currently expanding my knowledge in **AI development**, focusing on building practical AI applications using Python, LLMs, APIs, and modern AI frameworks, with a particular interest in RAG systems, AI chatbots, and AI agents that automate tasks and solve real-world problems.
