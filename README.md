@@ -16,6 +16,11 @@ I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. 
 
    **Technologies:** Python, Pandas, ETL, scikit-learn, Joblib, Streamlit, Matplotlib, Seaborn, Numpy, uv
 
+
+
+
+
+
 **RAG the Youtuber:** https://github.com/AndresTrujillo1811-bit/rag_youtuber_project
 - A RAG chatbot that answers questions about Data Engineering based on provided transcripts in Markdown-format.
 
