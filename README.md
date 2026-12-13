@@ -15,6 +15,7 @@ I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. 
  - A exam project in Data Engineering where I built a data pipeline for machine learning using Hemnet's data to predict house prices in Stockholm.
    **Technologies:** Python, Pandas, ETL, scikit-learn, Joblib, Streamlit, Matplotlib, Seaborn, Numpy, uv
 
+
 **RAG the Youtuber:** https://github.com/AndresTrujillo1811-bit/rag_youtuber_project
 - A RAG chatbot that answers questions about Data Engineering based on provided transcripts in Markdown-format.
   **Technologies**: Python, uv, Gemini-API, PydanticAI, LanceDB, FastAPI, Streamlit, Azure, requests
