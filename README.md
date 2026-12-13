@@ -23,20 +23,19 @@ A RAG chatbot that answers questions about Data Engineering based on provided tr
 
 **Data Engineer** 2024-2026
 
-* Python-programming
+* Python
 * SQL
 * Data pipelines (ETL/ELT)
-* dbt
-* Snowflake & DuckDB
+* Data warehouses
 * RAG systems
 * ML & AI
-* CI/CD: GitHub Actions
-* Cloud & Deployment: Azure
+* CI/CD
+* Cloud & Deployment
 * Docker
 
-** AI Developer** 2026-Present
+**AI Developer** 2026-Present
 
-* Python-programming
+* Python
 * SQL Server 2022
 * Amazon Web Services
 * Linux
