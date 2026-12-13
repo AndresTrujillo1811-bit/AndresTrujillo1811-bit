@@ -19,21 +19,5 @@ A exam project in Data Engineering where I built a data pipeline for machine lea
 A RAG chatbot that answers questions about Data Engineering based on provided transcripts in Markdown-format.
 **Technologies**: Python, uv, Gemini-API, PydanticAI, LanceDB, FastAPI, Streamlit, Azure, requests
 
-## Current Learning Journey 📲
-
-* Python
-* SQL & SQL Server 2022
-* Data pipelines (ETL/ELT)
-* Data warehouses: Snowflake & DuckDB
-* dbt
-* RAG systems
-* ML & AI
-* CI/CD
-* Cloud & Deployment: Azure & AWS
-* Docker
-* Linux
-* Data Modeling
-* PostgresSQL
-
 ## Current Focus 
 - I am currently expanding my knowledge in **AI development**, focusing on building practical AI applications using Python, LLMs, APIs, and modern AI frameworks, with a particular interest in RAG systems, AI chatbots, and AI agents that automate tasks and solve real-world problems.
