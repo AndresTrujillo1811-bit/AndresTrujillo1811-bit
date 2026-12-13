@@ -20,7 +20,7 @@ I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. 
 - **Technologies**: Python, Gemini-API, PydanticAI, LanceDB, FastAPI, Streamlit, Azure, requests, uv
 
 **HR Analytics Dashboard**: https://github.com/AndresTrujillo1811-bit/big_data_and_cloud_project_de24
-- Group project where we build a data pipeline to fetch, transform, and visualize job advertisements from the JobTech API, using a modern data stack. It demonstrates also a deployment of the pipeline and dashboard to Azure,
+- Group project where we build a data pipeline to fetch, transform, and visualize job advertisements from the JobTech API, using a modern data stack. It demonstrates also a deployment of the pipeline & dashboard to Azure,
 and orchestration.
 - **Technologies**: Python, SQL, ELT, DLT, DuckDB, DBT, Dagster, Streamlit, Docker, Azure, uv
 
