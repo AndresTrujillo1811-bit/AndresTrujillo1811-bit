@@ -9,7 +9,10 @@ I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. 
   
 - I am a motivated person who likes taking on new challenges, learning new technologies, and collaborating with others on new projects where I can apply my skills, contribute to the team, and continue developing professionaly.
 
-## Featured Projects ⌨️
+## Projects ⌨️
+
+**AndresBot - Python Discord Bot:** https://github.com/AndresTrujillo1811-bit/discord_bot_server
+- A simple Discord bot built in Python using the discord.py library, it was created for fun and to discover new libraries in Python.   
 
 **Stockholm House Prices Prediction:** https://github.com/AndresTrujillo1811-bit/stockholm_house_prices_prediction
  - A exam project in Data Engineering where I built a data pipeline for machine learning using Hemnet's data to predict house prices in Stockholm.
