@@ -12,7 +12,8 @@ I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. 
 ## Projects ⌨️
 
 **AndresBot - Python Discord Bot:** https://github.com/AndresTrujillo1811-bit/discord_bot_server
-- A simple Discord bot built in Python using the discord.py library, it was created for fun and to discover new libraries in Python.   
+- A simple Discord bot built in Python using the discord.py library, it was created for fun and to discover new libraries in Python.
+- **Technologies:** Python, discord.py, python-dotenv, uv  
 
 **Stockholm House Prices Prediction:** https://github.com/AndresTrujillo1811-bit/stockholm_house_prices_prediction
  - A exam project in Data Engineering where I built a data pipeline for machine learning using Hemnet's data to predict house prices in Stockholm.
@@ -20,7 +21,7 @@ I'm currently studying **AI Developer** at **Nackademin** in Stockholm, Sweden. 
 
 **RAG the Youtuber:** https://github.com/AndresTrujillo1811-bit/rag_youtuber_project
 - A RAG chatbot that answers questions about Data Engineering based on provided transcripts in Markdown-format.
-- **Technologies**: Python, Gemini-API, PydanticAI, LanceDB, FastAPI, Streamlit, Azure, requests, uv
+- **Technologies**: Python, Gemini-API, PydanticAI, LanceDB, FastAPI, Streamlit, Azure, requests, uv, python-dotenv
 
 **HR Analytics Dashboard**: https://github.com/AndresTrujillo1811-bit/big_data_and_cloud_project_de24
 - Group project where we build a data pipeline to fetch, transform, and visualize job advertisements from the JobTech API, using a modern data stack. It demonstrates also a deployment of the pipeline & dashboard to Azure,
